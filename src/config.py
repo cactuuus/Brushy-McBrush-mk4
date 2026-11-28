@@ -1,0 +1,5 @@
+MOTOR_PIN_NO = 21
+MOTOR_FREQ = 20000
+
+SONGS_DIR = "songs"
+SONGS_EXT = "bin"

@@ -1,0 +1,8 @@
+mpremote
+esptool
+requests
+librosa
+numpy
+
+# only needed for type hints in IDEs, not needed on the board
+micropython-esp32-stubs
